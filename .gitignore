@@ -8,3 +8,9 @@ wheels/
 
 # Virtual environments
 .venv
+.env
+
+# Local ingestion artifacts
+data/
+chroma_db/
+.chroma/
